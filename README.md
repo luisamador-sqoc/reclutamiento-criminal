@@ -73,3 +73,7 @@ pip install -r requirements.txt
 Luis Amador, Carlos A. Pérez Ricart, Thomas Favennec y Valentina Carbonell. El modelo de Colombia es de Luis Amador y Valentina Carbonell. Trabajo desarrollado en LAB-CO.
 
 LAB-CO mantiene una versión anterior del modelo de México en [lab-co/Crimen_Organizado](https://github.com/lab-co/Crimen_Organizado).
+
+## Licencia
+
+[MIT](LICENSE): puedes usar, adaptar y compartir este código, siempre que conserves el aviso de autoría. Los datos de terceros siguen las condiciones de su fuente.
