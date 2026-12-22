@@ -1,6 +1,6 @@
 # Datos de entrada
 
-Esta carpeta no se sube a GitHub. Los scripts buscan aquí estos archivos:
+El Excel del modelo de México está incluido: son conteos por entidad y mes, sin datos de personas. Cualquier otro archivo que pongas aquí no se sube a GitHub.
 
 | Archivo | Lo usa |
 |---|---|

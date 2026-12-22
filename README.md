@@ -19,7 +19,7 @@ Para quienes investigan seguridad, criminología o política pública, y para qu
 
 1. [diagrama_modelo.mdl](colombia/diagrama_modelo.mdl): la lógica del modelo de un vistazo (se abre con Vensim).
 2. [reclutamiento_colombia.R](colombia/reclutamiento_colombia.R): incluye sus datos en el código, así que corre sin archivos externos. Con 1,000 escenarios tarda bastante; para una prueba, reduce `n_scen`.
-3. [reclutamiento_optimizado.py](mexico/reclutamiento_optimizado.py): el modelo por entidad, pensado para Google Colab con GPU o TPU. Requiere el archivo que se describe en [datos/README.md](datos/README.md).
+3. [reclutamiento_optimizado.py](mexico/reclutamiento_optimizado.py): el modelo por entidad, pensado para Google Colab con GPU o TPU. Sus datos ya vienen incluidos y se describen en [datos/README.md](datos/README.md).
 
 ## Alcance y límites
 
@@ -46,7 +46,7 @@ Para quienes investigan seguridad, criminología o política pública, y para qu
 
 ## Cómo usarlo
 
-1. Coloca los archivos de entrada en `datos/`; la lista está en [datos/README.md](datos/README.md).
+1. Los datos de entrada ya están en `datos/`; se describen en [datos/README.md](datos/README.md).
 2. Ejecuta los scripts desde la carpeta principal del repositorio. Lo que generan se guarda en `resultados/`.
 3. Para R, instala los paquetes:
 
@@ -60,7 +60,7 @@ Para Python:
 pip install -r requirements.txt
 ```
 
-`datos/` y `resultados/` están excluidos de Git: las bases no se suben.
+El Excel del modelo de México está en `datos/`. Los resultados no se suben.
 
 ## Notas
 
