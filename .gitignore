@@ -1,0 +1,44 @@
+# Datos: nunca se suben
+datos/*
+!datos/README.md
+resultados/*
+!resultados/.gitkeep
+*.csv
+*.xls*
+*.dbf
+*.shp
+*.shx
+*.sav
+*.dta
+*.accdb
+*.mdb
+*.db
+*.duckdb
+*.sqlite
+*.parquet
+*.RData
+*.rds
+
+# Claves
+.env
+.env.*
+.Renviron
+*.pem
+*.key
+
+# Audio y documentos de trabajo
+*.mp3
+*.wav
+*.docx
+*.pdf
+
+# Temporales
+.Rhistory
+.Rproj.user/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+~$*
